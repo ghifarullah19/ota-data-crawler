@@ -1,0 +1,14 @@
+{
+  "hotel_indonesia_kempinski": {
+    "hotel_name": "Hotel Indonesia Kempinski Jakarta",
+    "agoda_url": "https://www.agoda.com/id-id",
+    "tiket_url": "https://www.tiket.com/id-id/hotel",
+    "trip_url": "https://id.trip.com/?locale=id-ID&curr=IDR"
+  },
+  "padma_hotel_bandung": {
+    "hotel_name": "Padma Hotel Bandung",
+    "agoda_url": "https://www.agoda.com/id-id",
+    "tiket_url": "https://www.tiket.com/id-id/hotel",
+    "trip_url": "https://id.trip.com/?locale=id-ID&curr=IDR"
+  }
+}
